@@ -1,0 +1,30 @@
+{
+  "PingTargets": [
+    { "Name": "Cloudflare DNS", "Host": "1.1.1.1" },
+    { "Name": "Google DNS", "Host": "8.8.8.8" }
+  ],
+  "DnsTargets": [
+    "microsoft.com",
+    "github.com"
+  ],
+  "PortTargets": [
+    { "Name": "Microsoft HTTPS", "Host": "www.microsoft.com", "Port": 443 },
+    { "Name": "Cloudflare DNS (TCP)", "Host": "1.1.1.1", "Port": 53 }
+  ],
+  "CriticalServices": [
+    "WinDefend",
+    "Dhcp",
+    "Dnscache",
+    "wuauserv",
+    "EventLog",
+    "MpsSvc"
+  ],
+  "Thresholds": {
+    "DiskFreeWarningPercent": 20,
+    "DiskFreeCriticalPercent": 10,
+    "RamUsedWarningPercent": 80,
+    "RamUsedCriticalPercent": 90,
+    "EventLogHours": 24,
+    "MaxEventsPerLog": 15
+  }
+}

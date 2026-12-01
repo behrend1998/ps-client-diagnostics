@@ -1,0 +1,14 @@
+# Generierte Diagnoseberichte & Logs (enthalten ggf. Systemdaten)
+reports/
+*.html
+*.json
+!config/targets.example.json
+
+# Lokale Konfigurationen
+config/targets.local.json
+
+# Windows & Editor-Dateien
+Thumbs.db
+Desktop.ini
+.vscode/
+*.log
