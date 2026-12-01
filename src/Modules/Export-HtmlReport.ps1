@@ -423,7 +423,7 @@ function Export-HtmlReport {
     </section>
 
     <footer>
-        Erstellt mit <strong>Win11-Client-Diagnostics</strong> (PowerShell $($DiagnosticData.PSVersion)) &middot; Modus: $(if ($DiagnosticData.Anonymized) { 'Anonymisiert' } else { 'Standard' })
+        Erstellt mit <strong>ps-client-diagnostics</strong> (PowerShell $($DiagnosticData.PSVersion)) &middot; Modus: $(if ($DiagnosticData.Anonymized) { 'Anonymisiert' } else { 'Standard' })
     </footer>
 </div>
 </body>

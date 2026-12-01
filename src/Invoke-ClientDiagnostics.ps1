@@ -77,7 +77,7 @@ $config = Get-Content -Path $ConfigPath -Raw -Encoding UTF8 | ConvertFrom-Json
 
 Write-Host ''
 Write-Host '============================================================' -ForegroundColor Cyan
-Write-Host '  Win11-Client-Diagnostics – Automatisierte Client-Analyse  ' -ForegroundColor Cyan
+Write-Host '  ps-client-diagnostics – Automatisierte Client-Analyse  ' -ForegroundColor Cyan
 Write-Host '============================================================' -ForegroundColor Cyan
 
 # 1. Systemanalyse

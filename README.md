@@ -1,4 +1,4 @@
-# Win11-Client-Diagnostics
+# ps-client-diagnostics
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE?logo=powershell&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?logo=windows&logoColor=white)
@@ -30,7 +30,7 @@ Dieses Tool bündelt alle Standardprüfungen in einem reproduzierbaren PowerShel
 ## Projektstruktur
 
 ```text
-Win11-Client-Diagnostics/
+ps-client-diagnostics/
 ├── config/
 │   └── targets.example.json       # Konfigurierbare Ping-/DNS-/Port-Ziele & Schwellenwerte
 ├── docs/
