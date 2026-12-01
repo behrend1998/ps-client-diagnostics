@@ -80,7 +80,7 @@ Repository klonen und das Skript aus dem Projektordner heraus starten:
 
 ```text
 ============================================================
-  Win11-Client-Diagnostics – Automatisierte Client-Analyse
+  ps-client-diagnostics – Automatisierte Client-Analyse
 ============================================================
 [1/4] Prüfe System, Hardware & Speicher...
 [2/4] Prüfe Netzwerkadapter, Ping, DNS & TCP-Ports...
@@ -95,8 +95,10 @@ Zusammenfassung:
 ------------------------------------------------------------
   Gesamtstatus                 [WARN]
 
-HTML-Bericht : C:\...\Win11-Client-Diagnostics\reports\Diagnostics_CLIENT-WIN11-01_20261201_090000.html
+HTML-Bericht : C:\...\ps-client-diagnostics\reports\Diagnostics_CLIENT-WIN11-01_20261201_090000.html
 ```
+
+Weitere technische Details zum Aufbau und Datenfluss findest du in [docs/architecture.md](docs/architecture.md).
 
 ---
 
