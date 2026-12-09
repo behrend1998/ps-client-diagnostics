@@ -22,8 +22,8 @@ Dieses Tool bündelt alle Standardprüfungen in einem reproduzierbaren PowerShel
 - **Netzwerk & Konnektivität (`Test-NetworkHealth`):** Aktive IPv4-Adapter (IP/CIDR, Gateway, DNS), automatischer Gateway- & Internet-Ping inkl. Latenz, DNS-Auflösung (`A`-Records) und TCP-Port-Checks (z. B. `443`, `53`).
 - **Sicherheit & Dienste (`Get-SecurityStatus`):** Microsoft-Defender-Status (Echtzeitschutz & Signaturalter), Windows-Firewall-Profile, BitLocker-Status (sofern mit Adminrechten ausgeführt) sowie Prüfung kritischer Windows-Dienste.
 - **Event-Log-Analyse (`Get-RecentErrors`):** Filtert kritische Fehler (`Critical` & `Error`) aus `System` und `Application` der letzten 24 Stunden.
-- **Offline HTML5-Dashboard (`Export-HtmlReport`):** Modernes, responsives Dark-Mode-Dashboard ohne externe CSS/JS-Abhängigkeiten.
-- **Privacy-Modus (`-Anonymize`):** Maskiert Hostnamen, Benutzer, Seriennummer und lokale IP-Adressen – ideal für Dokumentation, Screenshots oder externe Tickets.
+- **Offline-HTML-Bericht (`Export-HtmlReport`):** Übersichtlicher HTML5-Bericht im dunklen Design ohne externe CSS- oder JavaScript-Abhängigkeiten.
+- **Anonymisierungsmodus (`-Anonymize`):** Maskiert Hostnamen, Benutzer, Seriennummer und lokale IP-Adressen – ideal für Dokumentation, Screenshots oder externe Support-Tickets.
 
 ---
 
