@@ -118,5 +118,4 @@ Weitere technische Details zum Aufbau und Datenfluss findest du in [docs/archite
 
 ## Autor
 
-**Jan Behrend** – Angehender Fachinformatiker für Systemintegration (FISI)  
-Fokus: Microsoft Endpoint Management (Intune, Entra ID, Defender), Windows-Administration & PowerShell-Automatisierung.
+**Jan Behrend** – [github.com/behrend1998](https://github.com/behrend1998)
